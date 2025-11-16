@@ -1,0 +1,24 @@
+# Training configuration
+model:
+  num_blocks: 10  # ResNet blocks
+  num_channels: 128  # Channels per conv layer
+
+supervised:
+  batch_size: 256
+  learning_rate: 0.001
+  num_epochs: 20
+  weight_decay: 0.0001
+
+selfplay:
+  num_games: 1000
+  mcts_simulations: 400
+  num_workers: 4
+  temperature: 1.0
+  temp_threshold: 15  # moves before temp -> 0
+
+rl:
+  batch_size: 512
+  learning_rate: 0.0001
+  num_iterations: 100
+
+device: cuda  # or cpu
